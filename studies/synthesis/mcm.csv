@@ -1,0 +1,19 @@
+coefficients,variant,lut6,levels,source_vectors,serialized_vectors,mapped_vectors,hcub_log,mapped_sha256
+3_7_21,raw,54,4,1024,1024,1024,,616abb9e0e9b1dad752c7b3305be11981074b91643ebe8ca39a14842beb3e3cf
+3_7_21,ceq32,46,5,1024,1024,1024,,337e3212f1f62aed3d17dfba197c0b8c8e657f3cde8e607fa12f8cd89a16c15a
+3_7_21,hcub,47,5,1024,1024,1024,"mcm: 3 constant multiplier(s) sharing one operand -> 3 adder(s), depth 2, estimated bit cost 0 (independent 0).",e59c9d58b1598585be88f05edc000a63301b8067da3013c98c84c8e281fd204e
+3_7_21,hcub2,47,5,1024,1024,1024,"mcm: 3 constant multiplier(s) sharing one operand -> 3 adder(s), depth 2, estimated bit cost 0 (independent 0).",e59c9d58b1598585be88f05edc000a63301b8067da3013c98c84c8e281fd204e
+3_7_21,hcub3,47,5,1024,1024,1024,"mcm: 3 constant multiplier(s) sharing one operand -> 3 adder(s), depth 2, estimated bit cost 0 (independent 0).",e59c9d58b1598585be88f05edc000a63301b8067da3013c98c84c8e281fd204e
+3_7_21,hcub4,47,5,1024,1024,1024,"mcm: 3 constant multiplier(s) sharing one operand -> 3 adder(s), depth 2, estimated bit cost 0 (independent 0).",e59c9d58b1598585be88f05edc000a63301b8067da3013c98c84c8e281fd204e
+5_93,raw,54,5,1024,1024,1024,,699080ba9b76d15e49e958815006272e556afbf9f0ce4b76df24f192487c6574
+5_93,ceq32,48,6,1024,1024,1024,,c3111ded0da5ae7c80aa27ad6619da70faf45db52b2e02992c47fbeff8d45aa1
+5_93,hcub,47,6,1024,1024,1024,"mcm: 2 constant multiplier(s) sharing one operand -> 3 adder(s), depth 2, estimated bit cost 0 (independent 0).",f4bd7d865e685bf2a78111dd421ef71a15240ed2a742976ca324df7646386983
+5_93,hcub2,47,6,1024,1024,1024,"mcm: 2 constant multiplier(s) sharing one operand -> 3 adder(s), depth 2, estimated bit cost 0 (independent 0).",f4bd7d865e685bf2a78111dd421ef71a15240ed2a742976ca324df7646386983
+5_93,hcub3,47,6,1024,1024,1024,"mcm: 2 constant multiplier(s) sharing one operand -> 3 adder(s), depth 2, estimated bit cost 0 (independent 0).",f4bd7d865e685bf2a78111dd421ef71a15240ed2a742976ca324df7646386983
+5_93,hcub4,47,6,1024,1024,1024,"mcm: 2 constant multiplier(s) sharing one operand -> 3 adder(s), depth 2, estimated bit cost 0 (independent 0).",f4bd7d865e685bf2a78111dd421ef71a15240ed2a742976ca324df7646386983
+7_19_31,raw,62,4,1024,1024,1024,,0f58774ead36018772d26ad02e55377b33fc4b288d575de9ac0fe6b79fd20e11
+7_19_31,ceq32,57,4,1024,1024,1024,,fec4c7751e4ea8e62833224cd216ab9acdc2c3a96132693999edb30563090dd2
+7_19_31,hcub,52,6,1024,1024,1024,"mcm: 3 constant multiplier(s) sharing one operand -> 3 adder(s), depth 2, estimated bit cost 0 (independent 0).",edf9f92e8b96ecbf0c5c770913a9de68b1617e40288eab14565f8465129913bf
+7_19_31,hcub2,52,6,1024,1024,1024,"mcm: 3 constant multiplier(s) sharing one operand -> 3 adder(s), depth 2, estimated bit cost 0 (independent 0).",edf9f92e8b96ecbf0c5c770913a9de68b1617e40288eab14565f8465129913bf
+7_19_31,hcub3,52,6,1024,1024,1024,"mcm: 3 constant multiplier(s) sharing one operand -> 3 adder(s), depth 2, estimated bit cost 0 (independent 0).",edf9f92e8b96ecbf0c5c770913a9de68b1617e40288eab14565f8465129913bf
+7_19_31,hcub4,52,6,1024,1024,1024,"mcm: 3 constant multiplier(s) sharing one operand -> 3 adder(s), depth 2, estimated bit cost 0 (independent 0).",edf9f92e8b96ecbf0c5c770913a9de68b1617e40288eab14565f8465129913bf

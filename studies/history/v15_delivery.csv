@@ -1,0 +1,7 @@
+case,target,original_area,original_delay,candidate_area,candidate_delay,candidate_timing_eligible,baseline_proved,direct_proved,direct_trials,direct_selected_area_median,poly_v11_proved,poly_v11_trials,poly_v11_selected_area_median
+bilinear64,lut,5486.0,39.0,5556.0,39.0,True,True,0,3,5486.0,3,3,5486.0
+bilinear64,asic,1195.9973999999997,2726.01,1182.67128,2752.99,False,True,0,3,1195.9973999999997,3,3,1195.9973999999997
+piecewise_quad64,lut,5543.0,33.0,5561.0,32.0,True,True,3,3,5543.0,3,3,5543.0
+piecewise_quad64,asic,1173.87954,1602.25,1162.76958,1584.36,True,True,3,3,1162.76958,3,3,1162.76958
+color_matrix64,lut,3732.0,34.0,3725.0,33.0,True,True,0,3,3732.0,3,3,3725.0
+color_matrix64,asic,907.9549199999999,1253.01,909.2379599999999,1272.21,False,True,0,3,907.9549199999999,3,3,907.9549199999999

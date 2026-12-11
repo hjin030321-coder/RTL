@@ -1,0 +1,12 @@
+case,variant,record,DSP48E1,LUT1_to_6,CARRY4,MUXF7,MUXF8,mapped_sha256
+mux_shared_mac16,f000,frozen application run,4,33,0,0,0,426e0f75daf9d514221809b8a4e0603ffbac4e4e2b866012ce831d663c3e14f4
+mux_shared_mac16,f004,frozen application run,3,33,0,0,0,c6c8e8f34c0fb21ab94bd2a5db649987b99a22ce928cc2c375406cb241ba8a2f
+mux_shared_mac16,f002,frozen application run,2,33,0,0,0,4505425471df10043eba700bd4ea0113b94c5d5e1059f6c2a7ed5ec1c8ce26d0
+mux_shared_mac16,f003,frozen application run,2,49,10,0,0,4e3c2feec8f0c61b7ff4466510df96c72880f1b49d6e21ac17e9b9c258626b24
+bilinear32,f000,frozen application run,12,124,37,0,0,c2b28dd2cc2009850844dd65a8ef0b4e5a25294244c6d93824546e10e8932ef8
+bilinear32,f003,frozen application run,12,124,37,0,0,2fe1182a92f27cc076d757800f737897c6595384e1194a2facdc889d869435dc
+bilinear32,f006,frozen application run,12,124,37,0,0,fa92a6604d1a393701f37e53e31e1ca0e9c85408110f6bb8b19c63bc1ae45c11
+mux_shared_mac16,word_cbc,new pilot,4,33,0,0,0,3900e6d03391f593bf13f4d00bba14c028b19376ec023181e275abcd8fa632d9
+mux_shared_mac16,zero_rewrite_cbc,new pilot,4,33,0,0,0,70150d6ca933ae06bbd0690804d7511e84fa911f1047e7f591d3e159804857c8
+bilinear32,word_cbc,new pilot,13,124,37,0,0,98ac760384d3fc13ea53a8bba16961941149f05c9a20f41668627b570e5b73a1
+bilinear32,zero_rewrite_cbc,new pilot,12,124,37,0,0,8459f319e6c694785abba03a34c08a43950a5acbb1aabb38b403bdf5e889b0e2

@@ -1,0 +1,655 @@
+{
+  "R1_gate_controls": [
+    {
+      "case": "synthetic_sharing_late",
+      "stage": "compress2rs_if6",
+      "stage_status": "proved",
+      "proof_status": "proved",
+      "area": "3",
+      "depth": "2"
+    },
+    {
+      "case": "synthetic_sharing_late",
+      "stage": "joint",
+      "stage_status": "verified",
+      "proof_status": "proved",
+      "area": "3",
+      "depth": "2"
+    },
+    {
+      "case": "synthetic_sharing_late",
+      "stage": "tree",
+      "stage_status": "verified",
+      "proof_status": "proved",
+      "area": "3",
+      "depth": "2"
+    },
+    {
+      "case": "adder",
+      "stage": "compress2rs_if6",
+      "stage_status": "proved",
+      "proof_status": "proved",
+      "area": "243",
+      "depth": "51"
+    },
+    {
+      "case": "adder",
+      "stage": "joint",
+      "stage_status": "verified",
+      "proof_status": "proved",
+      "area": "243",
+      "depth": "51"
+    },
+    {
+      "case": "adder",
+      "stage": "tree",
+      "stage_status": "verified",
+      "proof_status": "proved",
+      "area": "243",
+      "depth": "51"
+    },
+    {
+      "case": "router",
+      "stage": "compress2rs_if6",
+      "stage_status": "proved",
+      "proof_status": "proved",
+      "area": "56",
+      "depth": "5"
+    },
+    {
+      "case": "router",
+      "stage": "joint",
+      "stage_status": "verified",
+      "proof_status": "proved",
+      "area": "56",
+      "depth": "5"
+    },
+    {
+      "case": "router",
+      "stage": "tree",
+      "stage_status": "verified",
+      "proof_status": "proved",
+      "area": "56",
+      "depth": "5"
+    },
+    {
+      "case": "multiplier",
+      "stage": "compress2rs_if6",
+      "stage_status": "timeout",
+      "proof_status": "timeout",
+      "area": "5958",
+      "depth": "53"
+    },
+    {
+      "case": "sin",
+      "stage": "compress2rs_if6",
+      "stage_status": "timeout",
+      "proof_status": "timeout",
+      "area": "1460",
+      "depth": "36"
+    }
+  ],
+  "R2_gate_controls": [
+    {
+      "case": "adder",
+      "case_status": "verified",
+      "strategy": "seed",
+      "area": "243",
+      "depth": "51",
+      "proof": "proved"
+    },
+    {
+      "case": "adder",
+      "case_status": "verified",
+      "strategy": "best_candidate",
+      "area": "241",
+      "depth": "51",
+      "proof": "proved"
+    },
+    {
+      "case": "adder",
+      "case_status": "verified",
+      "strategy": "none_joint",
+      "area": "241",
+      "depth": "51",
+      "proof": "proved"
+    },
+    {
+      "case": "adder",
+      "case_status": "verified",
+      "strategy": "maj_joint",
+      "area": "241",
+      "depth": "51",
+      "proof": "proved"
+    },
+    {
+      "case": "adder",
+      "case_status": "verified",
+      "strategy": "global_mfs2",
+      "area": "243",
+      "depth": "51",
+      "proof": "proved"
+    },
+    {
+      "case": "router",
+      "case_status": "incomplete",
+      "strategy": "seed",
+      "area": "56",
+      "depth": "5",
+      "proof": "proved"
+    },
+    {
+      "case": "router",
+      "case_status": "incomplete",
+      "strategy": "best_candidate",
+      "area": "54",
+      "depth": "5",
+      "proof": "proved"
+    },
+    {
+      "case": "router",
+      "case_status": "incomplete",
+      "strategy": "none_joint",
+      "area": "54",
+      "depth": "5",
+      "proof": "proved"
+    },
+    {
+      "case": "router",
+      "case_status": "incomplete",
+      "strategy": "maj_joint",
+      "area": "54",
+      "depth": "5",
+      "proof": "proved"
+    },
+    {
+      "case": "router",
+      "case_status": "incomplete",
+      "strategy": "global_mfs2",
+      "area": "45",
+      "depth": "5",
+      "proof": "proved"
+    }
+  ],
+  "R3_joint_solver": {
+    "matched_arm_requests": 40,
+    "joint_solver_timeout": 40,
+    "joint_selected_fallback": 40
+  },
+  "R4_direct_extraction": {
+    "source_only_workers_checked": 90,
+    "direct_witnesses_replayed": 297,
+    "independent_final_cec_proved": 9
+  },
+  "R4_square_post": [
+    {
+      "variant": "remap_area",
+      "status": "verified",
+      "area": "3894",
+      "depth": "50"
+    },
+    {
+      "variant": "abc_win_area",
+      "status": "verified",
+      "area": "3892",
+      "depth": "50"
+    },
+    {
+      "variant": "pure_none_area",
+      "status": "verified",
+      "area": "3894",
+      "depth": "50"
+    },
+    {
+      "variant": "pure_staged_area",
+      "status": "verified",
+      "area": "3894",
+      "depth": "50"
+    },
+    {
+      "variant": "pure_maj_area",
+      "status": "verified",
+      "area": "3893",
+      "depth": "50"
+    }
+  ],
+  "R5_unique_flows": {
+    "verified": 23,
+    "timeout": 28,
+    "invalid": 2
+  },
+  "R6_composition": {
+    "not_applicable_original_baseline": 10,
+    "not_attempted": 2,
+    "proved_under_trusted_yosys_lowering": 41
+  },
+  "R5_fir": [
+    {
+      "case": "fir4_shared8",
+      "arm": "direct_yosys",
+      "flow": "f000",
+      "lut": "213",
+      "level": "7"
+    },
+    {
+      "case": "fir4_shared8",
+      "arm": "roundtrip",
+      "flow": "f000",
+      "lut": "213",
+      "level": "7"
+    },
+    {
+      "case": "fir4_shared8",
+      "arm": "none",
+      "flow": "f000",
+      "lut": "213",
+      "level": "7"
+    },
+    {
+      "case": "fir4_shared8",
+      "arm": "peephole",
+      "flow": "f000",
+      "lut": "213",
+      "level": "7"
+    },
+    {
+      "case": "fir4_shared8",
+      "arm": "algebraic",
+      "flow": "f000",
+      "lut": "213",
+      "level": "7"
+    }
+  ],
+  "R6_fir": [
+    {
+      "case": "fir4_shared8",
+      "arm": "algebraic",
+      "flow": "f004",
+      "lut": "80",
+      "level": "7"
+    },
+    {
+      "case": "fir4_shared8",
+      "arm": "direct_yosys",
+      "flow": "f000",
+      "lut": "213",
+      "level": "7"
+    },
+    {
+      "case": "fir4_shared8",
+      "arm": "none",
+      "flow": "f000",
+      "lut": "213",
+      "level": "7"
+    },
+    {
+      "case": "fir4_shared8",
+      "arm": "peephole",
+      "flow": "f002",
+      "lut": "84",
+      "level": "7"
+    },
+    {
+      "case": "fir4_shared8",
+      "arm": "roundtrip",
+      "flow": "f000",
+      "lut": "213",
+      "level": "7"
+    }
+  ],
+  "R7_interleaved": [
+    {
+      "case": "factor_interleaved8",
+      "arm": "direct_yosys",
+      "flow": "f000",
+      "lut": "115",
+      "level": "6"
+    },
+    {
+      "case": "factor_interleaved8",
+      "arm": "roundtrip",
+      "flow": "f000",
+      "lut": "115",
+      "level": "6"
+    },
+    {
+      "case": "factor_interleaved8",
+      "arm": "none",
+      "flow": "f000",
+      "lut": "115",
+      "level": "6"
+    },
+    {
+      "case": "factor_interleaved8",
+      "arm": "peephole",
+      "flow": "f000",
+      "lut": "115",
+      "level": "6"
+    },
+    {
+      "case": "factor_interleaved8",
+      "arm": "multipass",
+      "flow": "f002",
+      "lut": "78",
+      "level": "6"
+    },
+    {
+      "case": "factor_interleaved8",
+      "arm": "algebraic",
+      "flow": "f002",
+      "lut": "78",
+      "level": "6"
+    }
+  ],
+  "R8_mux_shared_mac16_asap7": [
+    {
+      "flow": "f000",
+      "memberships": {
+        "extended_zero": false,
+        "rules": false
+      },
+      "area_library_units": 582.3835200000001,
+      "delay_ps": 1193.25
+    },
+    {
+      "flow": "f003",
+      "memberships": {
+        "extended_zero": true,
+        "rules": true
+      },
+      "area_library_units": 158.89284,
+      "delay_ps": 1066.96
+    }
+  ],
+  "R9_R10_coverage": {
+    "combined_cases": 12,
+    "combined_unique_flows": 160,
+    "new_flows": 22,
+    "supplement_cases": 6
+  },
+  "R11_proof_coverage": {
+    "chain_qualified_targets": 16,
+    "completed_case_measurements": 11,
+    "completed_target_measurements": 22,
+    "direct_cec_statuses": {
+      "missing": 2,
+      "timeout": 22
+    },
+    "direct_timeouts": 22,
+    "external_qualified_routes": 0,
+    "recorded_cases": 12,
+    "recorded_target_slots": 24,
+    "source_smt_statuses": {
+      "proved": 12
+    },
+    "word_statuses": {
+      "proved": 12
+    }
+  },
+  "R12_process": {
+    "planned_targets": 24,
+    "original_coverage": 16,
+    "staged_supplemental_union": 22,
+    "monolithic_supplemental_union": 22,
+    "monolithic_faster_in_all_process_comparisons": true
+  },
+  "R12_retest": [
+    {
+      "case": "plain_multiplier_u16",
+      "target": "lut",
+      "role": "control",
+      "monolithic_proved": "True",
+      "chain_proved": "True",
+      "monolithic_process_s": "0.7141149929957464",
+      "chain_process_s": "1.1365653889952227"
+    },
+    {
+      "case": "plain_multiplier_u16",
+      "target": "asic",
+      "role": "control",
+      "monolithic_proved": "True",
+      "chain_proved": "True",
+      "monolithic_process_s": "0.9040737930044997",
+      "chain_process_s": "1.3430429879954318"
+    },
+    {
+      "case": "conv3x3_shared_u32",
+      "target": "lut",
+      "role": "timeout",
+      "monolithic_proved": "True",
+      "chain_proved": "True",
+      "monolithic_process_s": "16.898892738012364",
+      "chain_process_s": "23.14587139901414"
+    },
+    {
+      "case": "plain_multiplier_u64",
+      "target": "lut",
+      "role": "timeout",
+      "monolithic_proved": "True",
+      "chain_proved": "True",
+      "monolithic_process_s": "6.5586404989880975",
+      "chain_process_s": "11.007129379999242"
+    },
+    {
+      "case": "plain_multiplier_u64",
+      "target": "asic",
+      "role": "timeout",
+      "monolithic_proved": "True",
+      "chain_proved": "True",
+      "monolithic_process_s": "5.960178317996906",
+      "chain_process_s": "12.54035412700614"
+    },
+    {
+      "case": "factor_u64",
+      "target": "lut",
+      "role": "timeout",
+      "monolithic_proved": "True",
+      "chain_proved": "True",
+      "monolithic_process_s": "13.039202140993439",
+      "chain_process_s": "19.216859220992774"
+    },
+    {
+      "case": "factor_u64",
+      "target": "asic",
+      "role": "timeout",
+      "monolithic_proved": "True",
+      "chain_proved": "True",
+      "monolithic_process_s": "6.921104957000352",
+      "chain_process_s": "16.9092992819933"
+    },
+    {
+      "case": "mux_factor_u64",
+      "target": "lut",
+      "role": "timeout",
+      "monolithic_proved": "True",
+      "chain_proved": "True",
+      "monolithic_process_s": "10.412986273993738",
+      "chain_process_s": "12.050834238994867"
+    }
+  ],
+  "R13_warm_seed": [
+    {
+      "cohort": "fixed_r10",
+      "left": "baseline_union",
+      "right": "rules_ckpt",
+      "planned": "12",
+      "win": "5",
+      "tie": "7",
+      "loss": "0",
+      "unavailable": "0"
+    },
+    {
+      "cohort": "fixed_r10",
+      "left": "baseline_union",
+      "right": "unseeded_union",
+      "planned": "12",
+      "win": "1",
+      "tie": "11",
+      "loss": "0",
+      "unavailable": "0"
+    },
+    {
+      "cohort": "fixed_r10",
+      "left": "pure",
+      "right": "rules_ckpt",
+      "planned": "12",
+      "win": "4",
+      "tie": "5",
+      "loss": "3",
+      "unavailable": "0"
+    },
+    {
+      "cohort": "fixed_r10",
+      "left": "seeded_new",
+      "right": "pure",
+      "planned": "12",
+      "win": "2",
+      "tie": "10",
+      "loss": "0",
+      "unavailable": "0"
+    },
+    {
+      "cohort": "external_whole_module",
+      "left": "baseline_union",
+      "right": "rules_ckpt",
+      "planned": "3",
+      "win": "0",
+      "tie": "3",
+      "loss": "0",
+      "unavailable": "0"
+    },
+    {
+      "cohort": "external_whole_module",
+      "left": "baseline_union",
+      "right": "unseeded_union",
+      "planned": "3",
+      "win": "0",
+      "tie": "3",
+      "loss": "0",
+      "unavailable": "0"
+    },
+    {
+      "cohort": "external_whole_module",
+      "left": "pure",
+      "right": "rules_ckpt",
+      "planned": "3",
+      "win": "0",
+      "tie": "3",
+      "loss": "0",
+      "unavailable": "0"
+    },
+    {
+      "cohort": "external_whole_module",
+      "left": "seeded_new",
+      "right": "pure",
+      "planned": "3",
+      "win": "0",
+      "tie": "3",
+      "loss": "0",
+      "unavailable": "0"
+    }
+  ],
+  "R13_three_repeats": {
+    "direct": {
+      "planned_targets": 24,
+      "available_targets": 22,
+      "proved_trials": 0,
+      "three_proofs_targets": 0
+    },
+    "poly": {
+      "planned_targets": 24,
+      "available_targets": 22,
+      "proved_trials": 57,
+      "three_proofs_targets": 14
+    },
+    "smt": {
+      "planned_targets": 24,
+      "available_targets": 22,
+      "proved_trials": 57,
+      "three_proofs_targets": 13
+    }
+  },
+  "V14_cec": {
+    "source_cases": 2,
+    "source_proofs_added": 0,
+    "cec_trials": 27,
+    "cec_proved": 21
+  },
+  "V15_source_proofs": {
+    "raw_smt": {
+      "attempts": 18,
+      "proved": 6
+    },
+    "pre_smt": {
+      "attempts": 18,
+      "proved": 0
+    },
+    "typed_smt": {
+      "attempts": 18,
+      "proved": 0
+    },
+    "poly_v11": {
+      "attempts": 18,
+      "proved": 18
+    }
+  },
+  "V16_external_source": {
+    "source_families": 4,
+    "formed_pairs": 2,
+    "planned": 144,
+    "attempted": 36,
+    "proof_statuses": {
+      "blocked_generation": 108,
+      "proved": 36
+    }
+  },
+  "V17_heldout_pairs": [
+    {
+      "module": "dsp_iq_mult",
+      "generation_status": "ok",
+      "status": "ready",
+      "unchanged": true
+    },
+    {
+      "module": "func_circle",
+      "generation_status": "failed_v17_frontend",
+      "status": "blocked_generation",
+      "unchanged": null
+    },
+    {
+      "module": "butterfly",
+      "generation_status": "failed_domain_and_interface",
+      "status": "blocked_generation",
+      "unchanged": null
+    }
+  ],
+  "V17_development_source": {
+    "source_families": 5,
+    "formed_pairs": 10,
+    "planned": 180,
+    "attempted": 180,
+    "proof_statuses": {
+      "not_established": 24,
+      "proved": 156
+    }
+  },
+  "V17_heldout_source": {
+    "source_families": 3,
+    "formed_pairs": 2,
+    "planned": 108,
+    "attempted": 36,
+    "proof_statuses": {
+      "blocked_generation": 72,
+      "proved": 36
+    }
+  },
+  "V17_heldout_delivery": {
+    "baseline_unqualified_rows": 252,
+    "rows": 378,
+    "selected": {
+      "baseline": 126,
+      "none": 252
+    },
+    "strict_gain_rows": 0
+  }
+}

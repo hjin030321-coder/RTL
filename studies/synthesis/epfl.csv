@@ -1,0 +1,9 @@
+case,round,local_luts,local_levels,record_objective,record_luts,record_levels,local_minus_record_luts,local_minus_record_levels,record_meets_local_depth_cap,record_dominates_local,upstream_blif
+adder,R2,241,51,size,129,126,112,-75,False,False,best_results/size/adder_size_2022.blif
+adder,R2,241,51,depth,339,5,-98,46,True,False,best_results/depth/adder_depth_2026.blif
+router,R2,45,5,size,18,8,27,-3,False,False,best_results/size/router_size_2026.blif
+router,R2,45,5,depth,25,3,20,2,True,True,best_results/depth/router_depth_2022.blif
+multiplier,R4,5837,53,size,4282,229,1555,-176,False,False,best_results/size/multiplier_size_2026.blif
+multiplier,R4,5837,53,depth,6381,25,-544,28,True,False,best_results/depth/multiplier_depth_2026.blif
+square,R4,3892,50,size,2894,192,998,-142,False,False,best_results/size/square_size_2026.blif
+square,R4,3892,50,depth,3690,10,202,40,True,True,best_results/depth/square_depth_2026.blif

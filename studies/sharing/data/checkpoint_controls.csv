@@ -1,0 +1,10 @@
+control,status,reason,proof_sha256,inputs,original_y,faulty_y,simulated_endpoint_sha256
+positive-replay,proved,,e888417cd74a08b7bb132f48fcf1d0e22b8881592a0a21341863fb6f45454e22,,,,
+polarity,inequivalent,frame-event-0-before-to-event-0-after found an output mismatch,664bdba4e3db7b9bda3e63562e48f4577c03d42aa97590f39090e7f42cada4b5,"{""a"":128,""b"":2,""c"":3,""d"":4,""s"":1}",256,12,160ad660e470d95400d80002d5092a7229def1690a412e9c5bc0c7a7b1f3a63a
+signedness,inequivalent,frame-event-0-after-to-post found an output mismatch,e09530b15a592abd86992553f339ccd2c7d2bc3e2e84dfde7ce94bd87cb1d18a,"{""a"":128,""b"":2,""c"":3,""d"":4,""s"":1}",256,65280,b9df50f84c33e8ce9b6e20a86aba7c376bc388605271c8b7ba4f727fa9e435c6
+stale-gate,rejected,supplied final netlist differs from same-run endpoint,0f74d1660dd88533fba1c2f9e56eb73bc51d5ca68fa2a7b699b5d00cd8146b27,,,,
+fanout,inequivalent,gate-abc found an output mismatch,a048a8fae31fba1c0f2f25a79f8715cd517bcf2bf8781bc261b0ab09cd41f517,"{""a"":45,""b"":223,""c"":94,""d"":37,""s"":0}",3478,470,77d44128d368c3bea55e6dd2c81d332ef126f2cc29a1ba01aa70c8dcf28a42d0
+hint-fanout,rejected,pre occurrence/polarity/width/fanout mismatch at $source.v:2$mul$1,7a8973c631344378a0feda4095fb4eb73f4ff3f52f732f7ed4ade9300a70a8e0,,,,
+hint-signedness,rejected,pre occurrence/polarity/width/fanout mismatch at $source.v:2$mul$1,06031e8dce23bd74dcfb4f0be7fb07e3705b78d1335e67d5d4640d65aa1c7e90,,,,
+hint-select,rejected,pre occurrence/polarity/width/fanout mismatch at $source.v:2$ternary$3,0d61a31a3704496a473ba658772d94ab0066f6dfde8e3824e420197aed3b69b2,,,,
+stale-members,rejected,native commit and sidecar disagree,be4aff22e3486e7efdf011f00c44e28b23eb915234a8a5597f3a2bf54b5fc5c2,,,,

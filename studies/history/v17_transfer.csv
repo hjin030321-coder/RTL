@@ -1,0 +1,17 @@
+cohort,case,backend,mapping,original_area,original_delay,candidate_area,candidate_delay,direct_cec_proved,same_source_cec_proved,cec_slots_each,direct_selected_area_T10,raw_smt_selected_area_T10,pre_smt_selected_area_T10,poly_v17_selected_area_T10
+development,muladd,asic,generated,140.52203999999998,898.22,130.38894,717.27,0,3,3,140.52203999999998,130.38894,130.38894,140.52203999999998
+development,muladd,lut,generated,554.0,16.0,570.0,12.0,0,3,3,554.0,554.0,554.0,554.0
+development,rgb,asic,generated,204.16374,843.66,204.16374,843.66,3,3,3,204.16374,204.16374,204.16374,204.16374
+development,rgb,lut,generated,781.0,10.0,781.0,10.0,3,3,3,781.0,781.0,781.0,781.0
+development,fir4_cascade,asic,generated,709.3170000000001,2073.28,701.85204,2046.23,0,3,3,709.3170000000001,701.85204,701.85204,701.85204
+development,fir4_cascade,lut,generated,2891.0,15.0,2867.0,15.0,0,3,3,2891.0,2867.0,2867.0,2867.0
+development,firtap,asic,generated,173.42909999999998,827.58,174.11436,800.22,0,3,3,173.42909999999998,173.42909999999998,173.42909999999998,173.42909999999998
+development,firtap,lut,generated,721.0,15.0,721.0,15.0,0,3,3,721.0,721.0,721.0,721.0
+development,hwbfly,asic,generated,768.7013400000002,3661.06,768.1472999999999,3706.59,0,3,3,768.7013400000002,768.7013400000002,768.7013400000002,768.7013400000002
+development,hwbfly,lut,generated,3262.0,18.0,3276.0,18.0,0,3,3,3262.0,3262.0,3262.0,3262.0
+heldout,butterfly,asic,missing_endpoint,,,,,0,0,3,,,,
+heldout,butterfly,lut,missing_endpoint,,,,,0,0,3,,,,
+heldout,dsp_iq_mult,asic,generated,312.74100000000004,1095.38,312.74100000000004,1095.38,3,3,3,312.74100000000004,312.74100000000004,312.74100000000004,312.74100000000004
+heldout,dsp_iq_mult,lut,generated,1350.0,15.0,1350.0,15.0,3,3,3,1350.0,1350.0,1350.0,1350.0
+heldout,func_circle,asic,missing_endpoint,,,,,0,0,3,,,,
+heldout,func_circle,lut,missing_endpoint,,,,,0,0,3,,,,

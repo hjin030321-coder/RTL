@@ -1,0 +1,5 @@
+width,baseline_area,baseline_delay,multi_persist_area,multi_persist_delay,local_area,local_delay,area_delta_pct,delay_delta_pct,adp_delta_pct,versus_official
+12,206.81,572.83,127.54,514.65,120.19,477.28,-5.763,-7.261,-12.606,beats_all
+20,543.25,681.06,380.21,620.81,374.22,570.04,-1.575,-8.178,-9.625,beats_all
+24,755.19,713.77,548.44,639.66,521.69,591.32,-4.877,-7.557,-12.066,beats_all
+40,1968.44,815.47,1351.45,743.80,1357.19,695.08,0.425,-6.550,-6.153,tie_or_tradeoff

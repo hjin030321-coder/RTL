@@ -1,0 +1,6 @@
+# Preserve original evidence bytes and allow CRLF in exported CSV records.
+*.csv -text whitespace=trailing-space,space-before-tab,cr-at-eol
+
+# These two frozen implementation snapshots end in a blank line.
+studies/history/word_search/baseline_v9.py whitespace=-blank-at-eof
+studies/history/word_search/word_egraph_v10.py whitespace=-blank-at-eof

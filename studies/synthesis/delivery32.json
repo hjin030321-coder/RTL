@@ -1,0 +1,122 @@
+{
+  "cap_s": 120,
+  "runs": {
+    "official": [
+      {
+        "name": "baseline",
+        "status": "ok",
+        "elapsed": 4.256,
+        "area": 1338.64,
+        "delay": 740.95,
+        "sha256": "b6a86a7f379a7c2c1f44b3b8336bedb51e8918ecf87720de313eb3deb6ef5ff9"
+      },
+      {
+        "name": "multi-persist",
+        "status": "ok",
+        "elapsed": 6.565,
+        "area": 888.07,
+        "delay": 689.6,
+        "sha256": "cd0b06e731870fa55523e09e40e8cb50a860c0361bf0cce3763a3d0dfe8c2472"
+      },
+      {
+        "name": "rover",
+        "status": "ok",
+        "elapsed": 8.653,
+        "area": 940.93,
+        "delay": 773.0,
+        "sha256": "acd0857f2020d0e29ac8a2255e91ece4cd4304c1fec486f87855564c7164d8dc"
+      },
+      {
+        "name": "multi",
+        "status": "ok",
+        "elapsed": 12.091,
+        "area": 1338.64,
+        "delay": 740.95,
+        "sha256": "2d202523963ca4917ea736446538f79eeebc10bcbf7f7446fa9cd86285388435"
+      },
+      {
+        "name": "reference",
+        "status": "ok",
+        "elapsed": 12.309
+      },
+      {
+        "name": "deliver",
+        "status": "ok",
+        "variant": "multi-persist",
+        "elapsed": 16.195,
+        "area": 888.07,
+        "delay": 689.6,
+        "limit": 689.6
+      }
+    ],
+    "project": [
+      {
+        "name": "baseline",
+        "status": "ok",
+        "elapsed": 3.587,
+        "area": 1338.64,
+        "delay": 740.95,
+        "sha256": "f18bba658d3ef3a867ab3fd660a098347df92c8d044b9f922100c22b9fec1fcb"
+      },
+      {
+        "name": "generate",
+        "status": "ok",
+        "elapsed": 3.8056278389999534
+      },
+      {
+        "name": "split_counts",
+        "status": "ok",
+        "elapsed": 6.292,
+        "area": 905.89,
+        "delay": 710.4,
+        "sha256": "11ffc85741262fa7f54a4f6687592538f185387494de204ec03e87f3c23c5927"
+      },
+      {
+        "name": "sum",
+        "status": "ok",
+        "elapsed": 8.773,
+        "area": 888.07,
+        "delay": 689.6,
+        "sha256": "95a4f0fec1ce6676749e6bc6bc85c7c47bd035a3df8fa84acf36469ff49fbcdb"
+      },
+      {
+        "name": "radix4_low",
+        "status": "ok",
+        "elapsed": 11.405,
+        "area": 887.85,
+        "delay": 661.77,
+        "sha256": "29895250af24c79ca6c7c24cf38a380ad772ac2fe5c54fb3ffc6b6de40474cef"
+      },
+      {
+        "name": "radix4_high",
+        "status": "ok",
+        "elapsed": 13.862,
+        "area": 868.79,
+        "delay": 645.39,
+        "sha256": "aa53896ce2fa4503551b3fa15a848d84bd5dd57149e20ad909581720e479c10b"
+      },
+      {
+        "name": "binary_high",
+        "status": "ok",
+        "elapsed": 16.247,
+        "area": 886.53,
+        "delay": 684.19,
+        "sha256": "db989b44cc370718842f293971a34624af3cb20d4687acaf7267c2488526c13e"
+      },
+      {
+        "name": "reference",
+        "status": "ok",
+        "elapsed": 16.464
+      },
+      {
+        "name": "deliver",
+        "status": "ok",
+        "variant": "radix4_high",
+        "elapsed": 20.602,
+        "area": 868.79,
+        "delay": 645.39,
+        "limit": 689.6
+      }
+    ]
+  }
+}
